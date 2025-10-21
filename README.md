@@ -1,38 +1,30 @@
 ## Sai Harsha Kondaveeti - AI/ML Engineer
 
-### About Me
-- 👋 Hi, I’m Sai Harsha Kondaveeti - A spirited Data Scientist/AI Engineer with rigorous hands-on experience in Machine Learning, NLP and Agentic AI
-- 👀 I’m aimed to develop AI Agents for workforce, in view of achieving autonomy at business workplace.
-- Implemented Advanced RAG & LLM for InCos AI Assistant in University Academic Settings to help students with their coursework.
-- Lead a team of 3 in Studying Medical Image Data and Satellite Imagery where main objective is Data Preprocessiing, Feature Engineering for making data ready to use Neural Networks for Inference.
-  
-- 🌱 I’m currently learning LangChain for Agentic AI and 
-- 💞️ I’m looking to collaborate on learning and implementing Langchain & other frameworks to develop an AI Agent Builder/Platform for Marketing.
+- Engineer and mentor building production AI/ML systems (Generative AI, NLP, Computer Vision, Agentic AI) and guiding teams from research to deployment
+- Specialized in end-to-end ML: from data to deployment using Python, TensorFlow, PyTorch, Hugging Face, LangChain, GCP, and more.
+- Passionate about practical AI: building/launching agentic AI platforms for business automation and workflow orchestration
+- Mentored 300+ aspiring AI professionals, running live sessions (batch & 1:1) for students, graduates, and career switchers
 
 ### Specialized in
-- Understanding Business Requirements and Project Design
-- Research Planning & Development 
-- Building custom AI powered solutions
-- Data driven insights for better decision making
-
-### Education
-- MSc Data Science - Roehampton University, London, UK
+- End-to-end ML project delivery: From business requirements to scalable production
+- Building and deploying custom AI-powered solutions (NLP, Generative AI, Automation)
+- Research planning, hands-on development, and cross-functional team leadership
+- Mentoring students and professionals in data science, AI, and MLOps
 
 ### Skills 
-- Python, SQL, Machine Learning, Predictive Modeling
-- NLP, Large Language Models and AI Agents & Assistants
-- Data Preprocessing, Statistical Analysis & Visualization
-- AWS Sagemaker, Notebooks, Pytorch
-- Git & GitHub
-- Model Development & Deployment
+- **Languages:** Python, SQL
+- **Machine Learning Engineering:** Predictive Modeling, Deep Learning, Model Deployment, MLOps
+- **NLP & Generative AI:** LLMs, Agentic AI, Hugging Face, LangChain, RAG, Vector Databases, Prompt Engineering
+- **Data SKills:** Data Preprocessing, Statistical Analysis, Data Visualization, Feature Engineering
+- **Cloud & Tools:** Google Cloud, Google AI Studio, Docker, Git, Jupyter, Streamlit, Gradio, FastAPI
 
-### Connect with me
-- LinkedIn - https://www.linkedin.com/in/saiharsha-kondaveeti
+### Education
+- MSc Data Science & AI, Roehampton University, London, UK
 
+---
+**Let's collaborate and build impactful AI solutions.**  
+- LinkedIn: [https://www.linkedin.com/in/saiharsha-kondaveeti](https://www.linkedin.com/in/saiharsha-kondaveeti)
+- X(Twitter): [https://x.com/saiharshakai](https://x.com/saiharshakai)
 
-<!---
-saiharsha-k/saiharsha-k is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
 
 
