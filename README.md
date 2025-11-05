@@ -1,4 +1,5 @@
-## Sai Harsha Kondaveeti - AI/ML Engineer
+# Sai Harsha Kondaveeti
+### AI/ML Engineer
 
 - Engineer and mentor building production AI/ML systems (Generative AI, NLP, Computer Vision, Agentic AI) and guiding teams from research to deployment
 - Specialized in end-to-end ML: from data to deployment using Python, TensorFlow, PyTorch, Hugging Face, LangChain, GCP, and more.
