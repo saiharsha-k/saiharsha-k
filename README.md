@@ -1,31 +1,54 @@
 # Sai Harsha Kondaveeti
-### AI/ML Engineer
+### AI and Machine Learning Engineer
 
-- Engineer and mentor building production AI/ML systems (Generative AI, NLP, Computer Vision, Agentic AI) and guiding teams from research to deployment
-- Specialized in end-to-end ML: from data to deployment using Python, TensorFlow, PyTorch, Hugging Face, LangChain, GCP, and more.
-- Passionate about practical AI: building/launching agentic AI platforms for business automation and workflow orchestration
-- Mentored 300+ aspiring AI professionals, running live sessions (batch & 1:1) for students, graduates, and career switchers
+I am an early-career AI and Machine Learning Engineer focused on building practical, production-oriented AI systems. 
+My work centers on machine learning, large language models, and agentic AI systems, with an emphasis on reliability, clarity, and real-world constraints.
 
-### Specialized in
-- End-to-end ML project delivery: From business requirements to scalable production
-- Building and deploying custom AI-powered solutions (NLP, Generative AI, Automation)
-- Research planning, hands-on development, and cross-functional team leadership
-- Mentoring students and professionals in data science, AI, and MLOps
+I enjoy working on problems where AI systems must operate over time, handle ambiguity, and remain understandable to humans after deployment. My interests are less about demos and more about how systems behave in practice.
 
-### Skills 
-- **Languages:** Python, SQL
-- **Machine Learning Engineering:** Predictive Modeling, Deep Learning, Model Deployment, MLOps
-- **NLP & Generative AI:** LLMs, Agentic AI, Hugging Face, LangChain, RAG, Vector Databases, Prompt Engineering
-- **Data SKills:** Data Preprocessing, Statistical Analysis, Data Visualization, Feature Engineering
-- **Cloud & Tools:** Google Cloud, Google AI Studio, Docker, Git, Jupyter, Streamlit, Gradio, FastAPI
+## What I work on
+- Machine learning models and data-driven systems built in Python  
+- Generative AI and LLM-based applications  
+- Agentic AI systems with explicit execution and coordination  
+- Open-source style projects exploring AI system reliability and observability  
+- End-to-end workflows from data preparation to deployment  
 
-### Education
-- MSc Data Science & AI, Roehampton University, London, UK
+## Current focus areas
+- Agent execution, coordination, and memory design  
+- Retrieval Augmented Generation and LLM workflows  
+- AI system observability, failure handling, and debugging  
+- Practical deployment using cloud infrastructure  
 
----
-**Let's collaborate and build impactful AI solutions.**  
-- LinkedIn: [https://www.linkedin.com/in/saiharsha-kondaveeti](https://www.linkedin.com/in/saiharsha-kondaveeti)
-- X(Twitter): [https://x.com/saiharshakai](https://x.com/saiharshakai)
+## Selected projects
+- **Agiorcx**  
+  Open-source style execution layer for AI agents, focused on governed execution, explicit control flow, and predictable behavior.
 
+- **Cordax**  
+  Coordination and operational intelligence layer designed to help understand, diagnose, and observe AI agent behavior in complex systems.
 
+- **LIA (LinkedIn Intelligence Agency)**  
+  A reference agentic system used to validate multi-agent coordination, persistent memory, execution boundaries, and failure observability in a real user-facing workflow.
 
+These projects are built as learning-driven, infrastructure-oriented systems rather than products, with an emphasis on understanding how agentic AI behaves in realistic conditions.
+
+## Technical skills
+- **Languages:** Python, SQL, Vector Databases  
+- **Machine Learning:** Supervised and unsupervised learning, deep learning, model evaluation  
+- **Generative AI:** LLMs, RAG, agentic systems, prompt engineering  
+- **Frameworks and tools:** PyTorch, TensorFlow, Hugging Face, LangChain  
+- **Data:** Data preprocessing, feature engineering, statistical analysis, visualization  
+- **Cloud and deployment:** Google Cloud Platform, Vertex AI, Cloud Run, Docker, FastAPI  
+- **Prototyping:** Streamlit, Gradio, Jupyter  
+
+## Education
+MSc in Data Science with a focus on AI & Machine Learning
+University of Roehampton, London
+
+## Mentoring and learning
+I regularly help students and early professionals understand machine learning and AI concepts through structured sessions and practical guidance. I care more about building strong fundamentals than chasing tools or trends.
+
+## Get in touch
+- LinkedIn: https://www.linkedin.com/in/saiharshakondaveeti  
+- X (Twitter): https://x.com/saiharshakai  
+
+I am open to junior or early-career AI and ML engineering roles, as well as collaboration on practical AI systems and open-source style projects.
