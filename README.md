@@ -4,7 +4,8 @@
 I am an early-career AI and Machine Learning Engineer focused on building practical, production-oriented AI systems. 
 My work centers on machine learning, large language models, and agentic AI systems, with an emphasis on reliability, clarity, and real-world constraints.
 
-I enjoy working on problems where AI systems must operate over time, handle ambiguity, and remain understandable to humans after deployment. My interests are less about demos and more about how systems behave in practice.
+I enjoy working on problems where AI systems must operate over time, handle ambiguity, and remain understandable to humans after deployment. 
+My interests are less about demos and more about how systems behave in practice.
 
 ## What I work on
 - Machine learning models and data-driven systems built in Python  
@@ -48,7 +49,7 @@ University of Roehampton, London
 I regularly help students and early professionals understand machine learning and AI concepts through structured sessions and practical guidance. I care more about building strong fundamentals than chasing tools or trends.
 
 ## Get in touch
-- LinkedIn: https://www.linkedin.com/in/saiharshakondaveeti  
-- X (Twitter): https://x.com/saiharshakai  
+- LinkedIn: [Sai Harsha Kondaveeti](https://www.linkedin.com/in/saiharshakondaveeti)  
+- X (Twitter): [Sai Harsha K](https://x.com/saiharshakai)  
 
 I am open to junior or early-career AI and ML engineering roles, as well as collaboration on practical AI systems and open-source style projects.
