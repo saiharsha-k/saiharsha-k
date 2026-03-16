@@ -1,55 +1,83 @@
 # Sai Harsha Kondaveeti
-### AI and Machine Learning Engineer
+### AI Engineer · Production AI Systems · RAG · MLOps · AI Agents
+AI is marketed as intelligent. It's deployed as fragile.
 
-I am an early-career AI and Machine Learning Engineer focused on building practical, production-oriented AI systems. 
-My work centers on machine learning, large language models, and agentic AI systems, with an emphasis on reliability, clarity, and real-world constraints.
+I am a Data Scientist & AI Engineer based in London. I got into AI not just to build demos, but to understand what breaks when real people use them at scale.
 
-I enjoy working on problems where AI systems must operate over time, handle ambiguity, and remain understandable to humans after deployment. 
-My interests are less about demos and more about how systems behave in practice.
+That obsession led me to work across the full production stack: 
+classical ML pipelines, LLMs, RAG systems, AI agents, backend APIs, and cloud deployment — not as separate experiments, but as one connected system that either holds under pressure or doesn't.
 
-## What I work on
-- Machine learning models and data-driven systems built in Python  
-- Generative AI and LLM-based applications  
-- Agentic AI systems with explicit execution and coordination  
-- Open-source style projects exploring AI system reliability and observability  
-- End-to-end workflows from data preparation to deployment  
+Along the way I noticed two problems nobody was solving cleanly. When agents start making decisions on behalf of organisations, who is accountable? And when multiple agents work together, what stops them from doing too much — or too little?
 
-## Current focus areas
-- Agent execution, coordination, and memory design  
-- Retrieval Augmented Generation and LLM workflows  
-- AI system observability, failure handling, and debugging  
-- Practical deployment using cloud infrastructure  
+That's what Agiorcx and Cordax are about.
 
-## Selected projects
-- **Agiorcx**  
-  Open-source style execution layer for AI agents, focused on governed execution, explicit control flow, and predictable behavior.
+---
 
-- **Cordax**  
-  Coordination and operational intelligence layer designed to help understand, diagnose, and observe AI agent behavior in complex systems.
+## Current Projects
 
-- **LIA (LinkedIn Intelligence Agency)**  
-  A reference agentic system used to validate multi-agent coordination, persistent memory, execution boundaries, and failure observability in a real user-facing workflow.
+### Agiorcx
+The governance layer for the Internet of Agents — where autonomous 
+systems coordinate with accountability, not just capability.  
+Deterministic coordination. Immutable contracts. Zero silent failures.
 
-These projects are built as learning-driven, infrastructure-oriented systems rather than products, with an emphasis on understanding how agentic AI behaves in realistic conditions.
+### Cordax
+The coordination brain for multi-agent systems — routing intent so 
+each agent stays focused, testable, and accountable.  
+Cordax separates the decision of *who acts* from *the act itself*. 
+Multi-agent systems fail because agents try to do too much. Cordax 
+fixes that.
 
-## Technical skills
-- **Languages:** Python, SQL, Vector Databases  
-- **Machine Learning:** Supervised and unsupervised learning, deep learning, model evaluation  
-- **Generative AI:** LLMs, RAG, agentic systems, prompt engineering  
-- **Frameworks and tools:** PyTorch, TensorFlow, Hugging Face, LangChain  
-- **Data:** Data preprocessing, feature engineering, statistical analysis, visualization  
-- **Cloud and deployment:** Google Cloud Platform, Vertex AI, Cloud Run, Docker, FastAPI  
-- **Prototyping:** Streamlit, Gradio, Jupyter  
+### LIA — LinkedIn Intelligence Agency
+A reference multi-agent system for validating coordination, 
+persistent memory, execution boundaries, and failure observability 
+in a real user-facing workflow.
+
+---
+
+## What I Build
+
+- End-to-end ML pipelines with MLOps practices
+- LLM applications and RAG pipelines for domain-specific systems
+- Prompt engineering frameworks: versioning, regression testing, evaluation
+- AI agent systems, orchestration patterns, and coordination design
+- Backend AI APIs with FastAPI
+- Cloud deployment on GCP (Vertex AI · Cloud Run) and AWS
+- Vector database and retrieval systems (FAISS · Pinecone · Weaviate)
+- Production trade-offs: reliability, latency, cost, monitoring, failure modes
+
+---
+
+## Technical Stack
+**Languages & Core:** Python · SQL  
+**ML/DL:** PyTorch · TensorFlow · Scikit-learn · Deep Learning · Model Evaluation  
+**Generative AI:** LLMs · RAG · Prompt Engineering · AI Agents · Fine-tuning  
+**Frameworks:** LangChain · LlamaIndex · Hugging Face · FastAPI  
+**Vector DBs:** FAISS · Pinecone · Weaviate  
+**Cloud & Deployment:** Google Cloud Platform · AWS · Vertex AI · Cloud Run · Docker  
+**MLOps/LLMOps:** Monitoring · Observability · Evaluation · CI/CD  
+**Prototyping:** Streamlit · Gradio · Jupyter  
+
+---
 
 ## Education
-MSc in Data Science with a focus on AI & Machine Learning
+**MSc Data Science (AI & Machine Learning)**  
 University of Roehampton, London
 
-## Mentoring and learning
-I regularly help students and early professionals understand machine learning and AI concepts through structured sessions and practical guidance. I care more about building strong fundamentals than chasing tools or trends.
+---
 
-## Get in touch
-- LinkedIn: [Sai Harsha Kondaveeti](https://www.linkedin.com/in/saiharshakondaveeti)  
-- X (Twitter): [Sai Harsha K](https://x.com/saiharshakai)  
+## Writing & Publishing
+Everything I build is documented publicly. Every repo has a matching post, article, or deep dive.
+- **Substack (Garvaman AI):** garvamanai.substack.com
+- **LinkedIn:** [Sai Harsha Kondaveeti](https://www.linkedin.com/in/saiharshakondaveeti)
+- **YouTube (Garvaman AI):** hands-on builds, walkthroughs, production stories
+- **Instagram:** [@garvaman.ai](https://instagram.com/garvaman.ai)
+- **X:** [@saiharshakai](https://x.com/saiharshakai)
 
-I am open to junior or early-career AI and ML engineering roles, as well as collaboration on practical AI systems and open-source style projects.
+---
+
+## Open To
+AI Engineer · Machine Learning Engineer · Generative AI Engineer · 
+LLMOps Engineer · Data Scientist  
+London · Eligible to work full-time in the UK · No sponsorship required
+
+> *Build reliable systems. Ship with intent.*
