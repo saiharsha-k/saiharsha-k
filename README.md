@@ -67,9 +67,9 @@ University of Roehampton, London
 
 ## Writing & Publishing
 Everything I build is documented publicly. Every repo has a matching post, article, or deep dive.
-- **Substack (Garvaman AI):** garvamanai.substack.com
+- **Substack:** [Garvaman AI](garvamanai.substack.com)
 - **LinkedIn:** [Sai Harsha Kondaveeti](https://www.linkedin.com/in/saiharshakondaveeti)
-- **YouTube (Garvaman AI):** hands-on builds, walkthroughs, production stories
+- **YouTube:** [Garvaman AI](https://youtube.com/@garvamanai) hands-on builds, walkthroughs, production stories
 - **Instagram:** [@garvaman.ai](https://instagram.com/garvaman.ai)
 - **X:** [@saiharshakai](https://x.com/saiharshakai)
 
