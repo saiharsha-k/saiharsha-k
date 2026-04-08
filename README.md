@@ -2,7 +2,7 @@
 ### AI Engineer · Production AI Systems · RAG · MLOps · AI Agents
 AI is marketed as intelligent. It's deployed as fragile.
 
-I am a Data Scientist & AI Engineer based in London. I got into AI not just to build demos, but to understand what breaks when real people use them at scale.
+I am an AI/ML Engineer based in London. In production: shipped hybrid RAG pipelines, 15+ automation workflows orchestrating 30+ services, OCR automation processing 2,000+ resumes, and a lead scoring model contributing to 12% higher conversion at Datavalley Inc.
 
 That obsession led me to work across the full production stack: 
 classical ML pipelines, LLMs, RAG systems, AI agents, backend APIs, and cloud deployment — not as separate experiments, but as one connected system that either holds under pressure or doesn't.
@@ -14,6 +14,16 @@ That's what Agiorcx and Cordax are about.
 ---
 
 ## Current Projects
+### Orion — Production AI Agency Platform
+A chat-first, mobile-first PWA personal AI agency built on OPAF 
+(Orion Production Agency Framework) — a custom 7-layer architecture 
+solving five documented production failures in agentic systems.
+
+**Core innovation:** a Reliability Layer with Silent Failure Detector, 
+typed AgentResult contracts, and checkpoint-based rollback. Built 
+with Python, FastAPI, Gemini 2.0 Flash, Qdrant, Supabase, MCP 
+connectors, and real-time SSE streaming.
+**Status:** Active build · Private repo · Demo available on request
 
 ### Agiorcx
 The governance layer for the Internet of Agents — where autonomous 
@@ -26,11 +36,6 @@ each agent stays focused, testable, and accountable.
 Cordax separates the decision of *who acts* from *the act itself*. 
 Multi-agent systems fail because agents try to do too much. Cordax 
 fixes that.
-
-### LIA — LinkedIn Intelligence Agency
-A reference multi-agent system for validating coordination, 
-persistent memory, execution boundaries, and failure observability 
-in a real user-facing workflow.
 
 ---
 
@@ -56,15 +61,11 @@ in a real user-facing workflow.
 **Cloud & Deployment:** Google Cloud Platform · AWS · Vertex AI · Cloud Run · Docker  
 **MLOps/LLMOps:** Monitoring · Observability · Evaluation · CI/CD  
 **Prototyping:** Streamlit · Gradio · Jupyter  
-
 ---
-
 ## Education
 **MSc Data Science (AI & Machine Learning)**  
 University of Roehampton, London
-
 ---
-
 ## Writing & Publishing
 Everything I build is documented publicly. Every repo has a matching post, article, or deep dive.
 - **Substack:** [Garvaman AI](garvamanai.substack.com)
@@ -72,9 +73,7 @@ Everything I build is documented publicly. Every repo has a matching post, artic
 - **YouTube:** [Garvaman AI](https://youtube.com/@garvamanai) hands-on builds, walkthroughs, production stories
 - **Instagram:** [@garvaman.ai](https://instagram.com/garvaman.ai)
 - **X:** [@saiharshakai](https://x.com/saiharshakai)
-
 ---
-
 ## Open To
 AI Engineer · Machine Learning Engineer · Generative AI Engineer · 
 LLMOps Engineer · Data Scientist  
