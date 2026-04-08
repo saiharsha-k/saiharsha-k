@@ -61,11 +61,15 @@ fixes that.
 **Cloud & Deployment:** Google Cloud Platform · AWS · Vertex AI · Cloud Run · Docker  
 **MLOps/LLMOps:** Monitoring · Observability · Evaluation · CI/CD  
 **Prototyping:** Streamlit · Gradio · Jupyter  
+
 ---
+
 ## Education
 **MSc Data Science (AI & Machine Learning)**  
 University of Roehampton, London
+
 ---
+
 ## Writing & Publishing
 Everything I build is documented publicly. Every repo has a matching post, article, or deep dive.
 - **Substack:** [Garvaman AI](garvamanai.substack.com)
@@ -73,7 +77,9 @@ Everything I build is documented publicly. Every repo has a matching post, artic
 - **YouTube:** [Garvaman AI](https://youtube.com/@garvamanai) hands-on builds, walkthroughs, production stories
 - **Instagram:** [@garvaman.ai](https://instagram.com/garvaman.ai)
 - **X:** [@saiharshakai](https://x.com/saiharshakai)
+
 ---
+
 ## Open To
 AI Engineer · Machine Learning Engineer · Generative AI Engineer · 
 LLMOps Engineer · Data Scientist  
